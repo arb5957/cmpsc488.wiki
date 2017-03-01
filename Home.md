@@ -1,6 +1,6 @@
 ### TODO:
 
-- [x] Draw cooldown
+- [ ] Draw cooldown
 - [ ] Implement passive items
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
