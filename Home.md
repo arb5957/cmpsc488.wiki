@@ -2,6 +2,7 @@
 
 - [x] Draw cooldown
 - [x] Implement passive items
+- [ ] Statistics for game over screen
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
@@ -12,5 +13,5 @@
 - [ ] More items / enemies / terrain
 - [ ] Sfx + Music
 
-- [ ] Statistics for game over screen
+
 
