@@ -3,15 +3,24 @@
 - [x] Draw cooldown
 - [x] Implement passive items
 - [ ] Statistics for game over screen
+- [ ] Leveling items
+- [ ] Allow all enemies to equip nearly all items
+- [ ] Drop rates
+- [ ] Firing hints for hotbar
+- [ ] Firing hings for drone
+- [ ] Map overlay
+- [ ] Save room state
+- [ ] More Sfx + Music
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
-- [ ] Basic Saving
+- [X] Basic Saving
 - [x] Escape Overlay
-- [ ] Transition between worlds / Go to a new world / World size
-- [ ] Basic Bosses
-- [ ] More items / enemies / terrain
-- [ ] Sfx + Music
+- [X] Transition between worlds / Go to a new world / World size
+- [X] Basic Bosses
+- [X] More items / enemies / terrain
+- [X] Sfx + Music
+
 
 
 
