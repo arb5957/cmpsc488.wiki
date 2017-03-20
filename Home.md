@@ -11,6 +11,7 @@
 - [ ] Map overlay
 - [ ] Save room state
 - [ ] More Sfx + Music
+- [ ] Drawing item xp
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
