@@ -3,11 +3,12 @@
 - [x] Draw cooldown
 - [x] Implement passive items
 - [ ] Statistics for game over screen
+- [X] Tooltip for hotbar
 - [ ] Leveling items
 - [ ] Allow all enemies to equip nearly all items
 - [ ] Drop rates
 - [ ] Firing hints for hotbar
-- [ ] Firing hings for drone
+- [ ] Firing hints for drone
 - [ ] Map overlay
 - [ ] Save room state
 - [ ] More Sfx + Music
