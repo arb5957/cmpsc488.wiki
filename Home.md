@@ -9,7 +9,7 @@
 - [ ] Drop rates
 - [ ] Firing hints for hotbar
 - [ ] Firing hints for drone
-- [ ] Map overlay
+- [ ] Map/Room overlay
 - [ ] Save room state
 - [ ] More Sfx + Music
 - [ ] Drawing item xp
