@@ -13,6 +13,7 @@
 - [ ] Save room state
 - [ ] More Sfx + Music
 - [ ] Drawing item xp
+- [ ] Only allow character names to have numbers or letters
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
