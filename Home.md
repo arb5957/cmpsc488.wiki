@@ -14,6 +14,7 @@ https://www.dropbox.com/s/iigr9tdkmc6qfkg/speech.7z?dl=0
 - [ ] More Sfx + Music
 - [ ] Drawing item xp
 - [x] Disallow # when choosing character names
+- [ ] Enemy health bars
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
