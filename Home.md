@@ -1,5 +1,5 @@
 ### TODO:
-
+https://www.dropbox.com/s/iigr9tdkmc6qfkg/speech.7z?dl=0
 - [x] Draw cooldown
 - [x] Implement passive items
 - [ ] Statistics for game over screen
