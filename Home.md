@@ -4,17 +4,17 @@ https://www.dropbox.com/s/iigr9tdkmc6qfkg/speech.7z?dl=0
 - [x] Implement passive items
 - [x] Statistics for game over screen
 - [X] Tooltip for hotbar
-- [ ] Leveling items
-- [ ] Allow all enemies to equip nearly all items
-- [ ] Drop rates
+- [X] Leveling items
+- [X] Allow all enemies to equip nearly all items
+- [X] Drop rates
 - [x] Firing hints for hotbar
 - [ ] Firing hints for drone
-- [ ] Map/Room overlay
+- [X] Map/Room overlay
 - [x] Save room state
 - [ ] More Sfx + Music
 - [ ] Drawing item xp
 - [x] Disallow # when choosing character names
-- [ ] Enemy health bars
+- [X] Enemy health bars
 
 #### Week 5 Spring Break(2 weeks) March 1-15__                                          
 - [X] Game over screen
