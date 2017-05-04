@@ -1,5 +1,6 @@
 ### TODO:
 https://www.dropbox.com/s/iigr9tdkmc6qfkg/speech.7z?dl=0
+https://www.dropbox.com/s/ed4xoupv7lwt164/wind.zip?dl=0
 - [x] Draw cooldown
 - [x] Implement passive items
 - [x] Statistics for game over screen
