@@ -1,4 +1,6 @@
-### TODO:
+### TODO: 
+***when leaving boss area go back to top left of game
+***when leaving tutorial you dont teleport back to right spot in town
 https://www.dropbox.com/s/iigr9tdkmc6qfkg/speech.7z?dl=0
 https://www.dropbox.com/s/ed4xoupv7lwt164/wind.zip?dl=0
 - [x] Draw cooldown
